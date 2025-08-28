@@ -1,0 +1,115 @@
+/* ===== Reset general ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #f9fafb, #e0e7ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+}
+
+/* ===== Card principal ===== */
+#app {
+  background: #ffffff;
+  max-width: 420px;
+  width: 100%;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Título ===== */
+h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+}
+
+/* ===== Inputs y selects ===== */
+input[type="number"],
+select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3);
+}
+
+/* ===== Botones ===== */
+button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease-in-out, filter 0.2s ease-in-out;
+}
+
+#calculate {
+  background: linear-gradient(180deg, #6366f1, #4f46e5);
+  color: white;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
+}
+
+#calculate:hover {
+  filter: brightness(1.05);
+}
+
+#calculate:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+#reload {
+  background: linear-gradient(180deg, #10b981, #059669);
+  color: white;
+  box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+#reload:hover {
+  filter: brightness(1.05);
+}
+
+#reload:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+/* ===== Resultado ===== */
+#result {
+  text-align: center;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  background: #f3f4f6;
+  border: 1px dashed #cbd5e1;
+  font-weight: 600;
+  color: #374151;
+  word-wrap: break-word;
+}
